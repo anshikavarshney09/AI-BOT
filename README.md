@@ -48,5 +48,4 @@ npm run dev
 Open http://localhost:3000 in your browser.
 
 ## Deployment
-The app is deployed on Vercel. Set `GOOGLE_GENERATIVE_AI_API_KEY` in the project's environment variables.This is the [assistant-ui](https://github.com/Yonom/assistant-ui) starter project.
-
+The app is deployed on Vercel. Set `GOOGLE_GENERATIVE_AI_API_KEY` in the project's environment variables.
