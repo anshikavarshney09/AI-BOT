@@ -117,11 +117,11 @@ const ThreadWelcome: FC = () => {
 const ThreadSuggestions: FC = () => {
   return (
     <div className="aui-thread-welcome-suggestions grid w-full gap-2 pb-4 @md:grid-cols-2">
-      {[
+            {[
         {
-          title: "What's the weather",
-          label: "in San Francisco?",
-          action: "What's the weather in San Francisco?",
+          title: "Explain REST APIs",
+          label: "with a simple example",
+          action: "Explain REST APIs with a simple example",
         },
         {
           title: "Explain React hooks",
@@ -134,9 +134,9 @@ const ThreadSuggestions: FC = () => {
           action: "Write a SQL query to find top customers",
         },
         {
-          title: "Create a meal plan",
-          label: "for healthy weight loss",
-          action: "Create a meal plan for healthy weight loss",
+          title: "Help me debug",
+          label: "my JavaScript code",
+          action: "Help me debug my JavaScript code",
         },
       ].map((suggestedAction, index) => (
         <m.div
